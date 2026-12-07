@@ -1,0 +1,20 @@
+{
+  "name": "demoji",
+  "package": "demoji",
+  "version": "1.0.0",
+  "title": "مكتبة demoji — مكتبة demoji للغة APL للغة APL",
+  "description": "مكتبة demoji للغة APL. كلمات عربية للغة APL تلف حزمة demoji.",
+  "entry": "demoji_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "demoji"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "demoji"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-demoji"
+}
