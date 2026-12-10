@@ -3,7 +3,7 @@
  "package": "demoji",
  "version": "1.0.0",
  "title": "مكتبة demoji للغة APL",
- "description": "مكتبة demoji للغة APL. كلمات عربية للغة APL تلف حزمة demoji.",
+ "description": "إزالة الرموز التعبيرية من النصوص واستبدالها بأسماء عربية: الوصف النصي ووقت تحديث القائمة.",
  "entry": "demoji_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
