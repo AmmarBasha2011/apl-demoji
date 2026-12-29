@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة demoji للغة APL
 
 مكتبة demoji للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `demoji`.
